@@ -1,0 +1,6 @@
+{
+  "name": "Meridian — The Interest Spread Simulation",
+  "description": "An interactive 10-slide financial presentation and live interest spread simulation by Group 1, Ninth Olympiad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
